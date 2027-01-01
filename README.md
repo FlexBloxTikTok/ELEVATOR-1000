@@ -27,3 +27,11 @@ The official challenge notice appears on every new session. The close button unl
 
 ## Important technical note
 This is the first playable browser build, not an Android APK yet. A truly bundled, guaranteed male narrator requires a recorded/generated voice asset packaged with the app. Browser speech synthesis uses voices provided by the browser/device, so availability varies. No flashing effects are used.
+
+
+## Three challenge modes and completion rewards
+- **1,000 floors:** complete Floor 0 to earn **$100,000,000** and the **1K Mode Champion** badge.
+- **3,000 floors:** choose Next Mode after the first completion to earn **$1,000,000,000** and the **3K Mode Champion** badge.
+- **10,000 floors:** choose Next Mode after the second completion to earn **$100,000,000,000,000** and the **10K Mode Champion** badge.
+- Each completion displays a unique claim code and a copy button. Send the code to the Game Owner on Discord to request the matching Mode role. Role assignment is manual; the game does not connect to Discord or assign server roles automatically.
+- Closing and reopening the game starts a fresh session at Floor 1000.
