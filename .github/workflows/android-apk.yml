@@ -8,6 +8,7 @@ on:
       - 'index.html'
       - 'style.css'
       - 'game.js'
+      - 'app-logo.svg'
       - '*.gradle.kts'
       - 'settings.gradle.kts'
       - 'gradle.properties'
@@ -28,6 +29,7 @@ jobs:
         run: |
           mkdir -p app/src/main/assets
           cp index.html style.css game.js app/src/main/assets/
+          cp app-logo.svg app/src/main/assets/
       - name: Build debug APK
         run: gradle assembleDebug
       - name: Upload APK
